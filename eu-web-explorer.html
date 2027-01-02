@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EU web explorer: 25 measures, 27 countries | Hiperlink Digital</title>
+<meta name="description" content="Compare security, email, speed, accessibility and tracking on 452,998 websites: 27 EU countries, 12 sectors and three groups by popularity.">
+<link rel="canonical" href="https://hiperlinkdigital.github.io/eu-web-explorer.html">
+<style>
+:root{--ink:#1d2327;--soft:#50575e;--bg:#fff;--link:#0a4b78;--bar:#2a78d6;--eu:#50575e;--line:#d9dcde;--track:#f0f2f4}
+body{font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:52rem;margin:0 auto;padding:2rem 1rem;color:var(--ink);background:var(--bg)}
+h1{font-size:1.8rem;line-height:1.25;margin:0 0 .5rem}
+h2{font-size:1.3rem;margin:2rem 0 .4rem}
+a{color:var(--link)}
+ul{padding-left:1.2rem}
+form{display:flex;flex-wrap:wrap;gap:1rem;margin:1.5rem 0 1rem}
+label{display:flex;flex-direction:column;gap:.25rem;font-weight:600;font-size:.95rem;flex:1 1 16rem}
+select{font:inherit;padding:.5rem;border:1px solid #8a9299;border-radius:4px;background:var(--bg);color:var(--ink);width:100%;min-height:44px}
+select:focus-visible,a:focus-visible{outline:3px solid var(--bar);outline-offset:2px}
+#opis{margin:.2rem 0 1rem}
+#opis strong{display:block;font-size:1.15rem}
+#opis span{color:var(--soft)}
+table{border-collapse:collapse;width:100%}
+caption{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+thead th{font-size:.85rem;color:var(--soft);text-align:left;font-weight:600}
+th,td{padding:.3rem .5rem;border-bottom:1px solid var(--line)}
+tbody th{text-align:left;font-weight:400;width:13rem}
+.n,.v,thead .r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.n{color:var(--soft);font-size:.9rem;width:5rem}
+.v{width:3.5rem;font-weight:600}
+.b span{display:block;height:14px;background:var(--bar);border-radius:0 4px 4px 0;min-width:2px}
+.b{padding-left:0;padding-right:0}
+.eu th,.eu .v{font-weight:700}
+.eu .b span{background:var(--eu)}
+footer{margin-top:3rem;font-size:.9rem;color:var(--soft)}
+@media (max-width:34rem){.n,thead .s{display:none}tbody th{width:8.5rem}body{padding-top:1.2rem}}
+@media (prefers-color-scheme:dark){:root{--ink:#e6e6e6;--soft:#a7aaad;--bg:#16181a;--link:#7cc4ff;--bar:#3987e5;--eu:#a7aaad;--line:#34383c}}
+</style>
+</head>
+<body>
+<main>
+<h1>EU web explorer</h1>
+<p>How do websites in your country compare with the rest of the EU? Pick one of 25 measures and see 27 countries, 12 sectors or three groups of sites by popularity. The numbers come from our measurement of 452,998 home pages, made from 23 December 2026 to 2 January 2027.</p>
+<form onsubmit="return false">
+<label for="m">Measure
+<select id="m" autocomplete="off">
+<optgroup label="Privacy and email"><option value="tracking_before_click_pct">Tracking before the first click</option><option value="third_party_cookies_pct">Third-party cookies</option><option value="spf_pct">SPF record</option><option value="dmarc_pct">DMARC record</option><option value="dmarc_quarantine_or_reject_pct">DMARC: quarantine or reject</option><option value="dmarc_reject_pct">DMARC: reject</option><option value="mx_domains_without_dmarc_pct">Receives email, no DMARC</option></optgroup>
+<optgroup label="Security"><option value="https_pct">HTTPS everywhere</option><option value="hsts_1y_pct">HSTS for at least a year</option><option value="framing_protection_pct">Framing protection</option><option value="csp_enforced_pct">Enforced Content-Security-Policy</option><option value="jquery_below_3_5_pct">jQuery older than 3.5</option><option value="security_score_100_pct">All five security checks</option><option value="dnssec_pct">DNSSEC</option><option value="caa_pct">CAA record</option></optgroup>
+<optgroup label="Speed, accessibility and SEO"><option value="median_score">Median overall score</option><option value="cwv_pass_pct">Core Web Vitals passed</option><option value="accessibility_90_plus_pct">Accessibility score of 90 or more</option><option value="accessibility_100_pct">Accessibility score of 100</option><option value="low_contrast_pct">Text with too little contrast</option><option value="seo_100_pct">SEO score of 100</option><option value="no_meta_description_pct">No meta description</option></optgroup>
+<optgroup label="Technology"><option value="wordpress_at_least_pct">WordPress (at least)</option><option value="mail_at_microsoft_pct">Email at Microsoft</option><option value="mail_at_google_pct">Email at Google</option></optgroup>
+</select></label>
+<label for="s">Compare
+<select id="s" autocomplete="off"><option value="countries">27 EU countries</option><option value="sectors">12 sectors</option><option value="groups">Popular and less popular sites</option></select></label>
+</form>
+<p id="opis" aria-live="polite"><strong>Tracking before the first click</strong> A known tracking or advertising tool loads before the visitor clicks anything. <span>Lower is better.</span></p>
+<table>
+<caption>Share of home pages by country</caption>
+<thead><tr><th id="h">Country</th><th class="r s">Sites</th><th><span id="k">Share of sites, 0 to 100%</span></th><th class="r">Value</th></tr></thead>
+<tbody id="t">
+<tr><th scope="row">Netherlands</th><td class="n">18,103</td><td class="b"><span style="width:65%"></span></td><td class="v">65%</td></tr>
+<tr><th scope="row">Poland</th><td class="n">35,509</td><td class="b"><span style="width:65%"></span></td><td class="v">65%</td></tr>
+<tr><th scope="row">Estonia</th><td class="n">2,478</td><td class="b"><span style="width:64%"></span></td><td class="v">64%</td></tr>
+<tr><th scope="row">Greece</th><td class="n">10,880</td><td class="b"><span style="width:64%"></span></td><td class="v">64%</td></tr>
+<tr><th scope="row">Hungary</th><td class="n">10,119</td><td class="b"><span style="width:62%"></span></td><td class="v">62%</td></tr>
+<tr><th scope="row">Czechia</th><td class="n">11,458</td><td class="b"><span style="width:61%"></span></td><td class="v">61%</td></tr>
+<tr><th scope="row">Lithuania</th><td class="n">3,876</td><td class="b"><span style="width:61%"></span></td><td class="v">61%</td></tr>
+<tr><th scope="row">Malta</th><td class="n">1,305</td><td class="b"><span style="width:60%"></span></td><td class="v">60%</td></tr>
+<tr><th scope="row">Bulgaria</th><td class="n">7,172</td><td class="b"><span style="width:58%"></span></td><td class="v">58%</td></tr>
+<tr><th scope="row">Latvia</th><td class="n">2,931</td><td class="b"><span style="width:58%"></span></td><td class="v">58%</td></tr>
+<tr><th scope="row">Spain</th><td class="n">46,976</td><td class="b"><span style="width:58%"></span></td><td class="v">58%</td></tr>
+<tr><th scope="row">Cyprus</th><td class="n">1,728</td><td class="b"><span style="width:57%"></span></td><td class="v">57%</td></tr>
+<tr><th scope="row">Ireland</th><td class="n">6,215</td><td class="b"><span style="width:57%"></span></td><td class="v">57%</td></tr>
+<tr><th scope="row">Portugal</th><td class="n">11,070</td><td class="b"><span style="width:57%"></span></td><td class="v">57%</td></tr>
+<tr><th scope="row">Slovakia</th><td class="n">6,281</td><td class="b"><span style="width:57%"></span></td><td class="v">57%</td></tr>
+<tr><th scope="row">Romania</th><td class="n">19,018</td><td class="b"><span style="width:56%"></span></td><td class="v">56%</td></tr>
+<tr><th scope="row">Belgium</th><td class="n">12,321</td><td class="b"><span style="width:52%"></span></td><td class="v">52%</td></tr>
+<tr><th scope="row">Italy</th><td class="n">56,354</td><td class="b"><span style="width:52%"></span></td><td class="v">52%</td></tr>
+<tr><th scope="row">France</th><td class="n">65,483</td><td class="b"><span style="width:51%"></span></td><td class="v">51%</td></tr>
+<tr><th scope="row">Croatia</th><td class="n">4,776</td><td class="b"><span style="width:50%"></span></td><td class="v">50%</td></tr>
+<tr><th scope="row">Denmark</th><td class="n">6,826</td><td class="b"><span style="width:49%"></span></td><td class="v">49%</td></tr>
+<tr class="eu"><th scope="row">EU</th><td class="n">452,998</td><td class="b"><span style="width:49%"></span></td><td class="v">49%</td></tr>
+<tr><th scope="row">Finland</th><td class="n">6,461</td><td class="b"><span style="width:49%"></span></td><td class="v">49%</td></tr>
+<tr><th scope="row">Sweden</th><td class="n">11,132</td><td class="b"><span style="width:49%"></span></td><td class="v">49%</td></tr>
+<tr><th scope="row">Slovenia</th><td class="n">3,200</td><td class="b"><span style="width:48%"></span></td><td class="v">48%</td></tr>
+<tr><th scope="row">Luxembourg</th><td class="n">1,807</td><td class="b"><span style="width:40%"></span></td><td class="v">40%</td></tr>
+<tr><th scope="row">Germany</th><td class="n">79,678</td><td class="b"><span style="width:23%"></span></td><td class="v">23%</td></tr>
+<tr><th scope="row">Austria</th><td class="n">9,841</td><td class="b"><span style="width:21%"></span></td><td class="v">21%</td></tr>
+</tbody>
+</table>
+<h2>Before you quote a number</h2>
+<ul>
+<li>The sites come from public lists and are not a random sample. The smallest sites are rare in them.</li>
+<li>Shares for the EU, the countries and the popularity groups are weighted, so a percentage times the number of sites does not give a count.</li>
+<li>The sector is known for 44,949 sites, all well-known organisations. The sector rows do not describe every shop or news site.</li>
+<li>Each home page was tested once, from outside. A missing header or an early tracker does not prove that a site is unsafe or breaks the law.</li>
+</ul>
+<h2>Report and data</h2>
+<p>The method, charts and sampling margins are in the report <a href="https://hiperlink.digital/insights/state-of-the-european-web-2026/">State of the European Web 2026</a>. The CSV files are <a href="https://github.com/hiperlinkdigital/state-of-the-european-web-2026">on GitHub</a>. Everything is CC BY 4.0: use it freely and name Hiperlink Digital as the source.</p>
+</main>
+<footer><p>Made by Hiperlink Digital, a web agency from Croatia. This page sets no cookies and loads nothing from other sites. It was built with AI, and its figures come from the published data files.</p></footer>
+<script>
+(function(){
+var K=["tracking_before_click_pct","third_party_cookies_pct","spf_pct","dmarc_pct","dmarc_quarantine_or_reject_pct","dmarc_reject_pct","mx_domains_without_dmarc_pct","https_pct","hsts_1y_pct","framing_protection_pct","csp_enforced_pct","jquery_below_3_5_pct","security_score_100_pct","dnssec_pct","caa_pct","median_score","cwv_pass_pct","accessibility_90_plus_pct","accessibility_100_pct","low_contrast_pct","seo_100_pct","no_meta_description_pct","wordpress_at_least_pct","mail_at_microsoft_pct","mail_at_google_pct"],M={"tracking_before_click_pct":["Tracking before the first click","A known tracking or advertising tool loads before the visitor clicks anything.",-1],"third_party_cookies_pct":["Third-party cookies","Third-party cookies set during the test, without any click.",-1],"spf_pct":["SPF record","The domain lists the servers that may send its email.",1],"dmarc_pct":["DMARC record","The domain publishes a DMARC record, the parent domain's included.",1],"dmarc_quarantine_or_reject_pct":["DMARC: quarantine or reject","The DMARC policy asks for forged messages to go to spam or to be rejected.",1],"dmarc_reject_pct":["DMARC: reject","The strictest DMARC policy, which asks for forged messages to be rejected.",1],"mx_domains_without_dmarc_pct":["Receives email, no DMARC","Among domains that receive email: no DMARC record.",-1],"https_pct":["HTTPS everywhere","The home page opens over HTTPS and nothing on it loads over plain HTTP.",1],"hsts_1y_pct":["HSTS for at least a year","The site tells browsers to use only HTTPS for a year or longer.",1],"framing_protection_pct":["Framing protection","Other sites cannot load the page inside a frame.",1],"csp_enforced_pct":["Enforced Content-Security-Policy","The site limits what the browser may load. Report-only policies do not count.",1],"jquery_below_3_5_pct":["jQuery older than 3.5","The page loads a jQuery version with publicly known flaws, by version number.",-1],"security_score_100_pct":["All five security checks","HTTPS, HSTS, framing protection, an enforced CSP, and jQuery 3.5 or later or no jQuery.",1],"dnssec_pct":["DNSSEC","The domain's DNS records are signed.",1],"caa_pct":["CAA record","The domain says which authorities may issue certificates for it.",1],"median_score":["Median overall score","0 to 100: the average of speed, accessibility, SEO, security, and privacy and email.",1],"cwv_pass_pct":["Core Web Vitals passed","Passes on mobile, among sites that have enough visitors for Google's data.",1],"accessibility_90_plus_pct":["Accessibility score of 90 or more","Automated Lighthouse checks, which find only some barriers.",1],"accessibility_100_pct":["Accessibility score of 100","Passes every automated accessibility check that counts in the Lighthouse score.",1],"low_contrast_pct":["Text with too little contrast","At least one text on the page has too little contrast.",-1],"seo_100_pct":["SEO score of 100","Passes every basic SEO check in Lighthouse.",1],"no_meta_description_pct":["No meta description","The page has no description for search results.",-1],"wordpress_at_least_pct":["WordPress (at least)","WordPress recognised in the page code. The real share may be higher.",0],"mail_at_microsoft_pct":["Email at Microsoft","Main mail server at Microsoft, among domains that receive email.",0],"mail_at_google_pct":["Email at Google","Main mail server at Google, among domains that receive email.",0]},D={"countries":[["EU",452998,1,49,6,90,68,24,10,29,94,29,38,21,20,10,14,5,76,68,46,7,69,42,26,39,20,10],["Germany",79678,0,23,3,90,66,29,14,32,96,37,47,24,17,13,4,5,79,79,54,10,63,39,26,26,22,5],["Netherlands",18103,0,65,7,95,84,38,18,15,97,47,52,27,16,18,59,10,79,79,44,8,73,47,23,37,49,11],["Austria",9841,0,21,3,91,64,23,11,35,95,29,36,22,21,9,5,4,78,76,55,9,63,40,26,36,35,4],["Denmark",6826,0,49,6,82,69,43,30,26,95,32,36,20,17,9,69,3,78,76,50,8,60,43,28,39,39,10],["Finland",6461,0,49,7,89,70,17,6,28,96,37,40,25,10,16,6,2,78,77,59,11,59,51,26,57,44,13],["Belgium",12321,0,52,6,88,71,26,11,27,94,31,43,19,21,9,30,4,77,74,46,6,70,44,29,32,43,10],["Estonia",2478,0,64,4,92,73,34,12,26,96,30,44,18,18,10,23,3,77,78,45,7,68,45,29,50,22,13],["France",65483,0,51,7,89,69,21,9,29,94,31,41,24,19,11,22,4,77,68,43,6,72,48,20,38,20,11],["Luxembourg",1807,0,40,5,87,64,30,11,32,96,40,36,18,13,10,14,4,77,69,51,8,68,45,30,41,37,8],["Sweden",11132,0,49,6,84,68,25,14,29,96,30,35,21,13,10,52,4,77,81,56,13,57,39,25,43,42,13],["Lithuania",3876,0,61,5,93,58,20,8,42,94,24,35,35,20,10,2,3,76,72,48,7,68,45,30,46,20,11],["Malta",1305,0,60,8,71,67,20,4,34,96,38,43,33,14,16,2,18,76,58,42,6,69,29,41,56,46,26],["Czechia",11458,0,61,7,80,55,20,6,42,91,24,49,18,42,7,64,5,75,77,47,5,71,48,23,20,18,10],["Spain",46976,0,58,8,90,69,26,9,27,93,25,34,21,19,8,4,4,75,56,43,6,73,37,25,44,15,14],["Ireland",6215,0,57,9,83,58,20,10,39,93,34,40,22,17,10,1,2,75,69,50,9,66,32,25,45,30,22],["Latvia",2931,0,58,5,84,58,28,13,37,90,23,36,18,31,7,9,5,75,76,40,8,73,38,34,32,21,18],["Poland",35509,0,65,7,94,69,32,10,30,93,20,31,13,27,6,10,10,75,67,44,8,69,42,26,40,9,9],["Portugal",11070,0,57,7,91,73,26,13,24,94,32,36,23,23,12,7,3,75,54,41,6,73,42,27,43,24,12],["Romania",19018,0,56,6,92,67,21,10,31,92,27,36,22,21,11,2,3,75,67,38,6,77,44,30,51,6,11],["Slovakia",6281,0,57,5,93,58,21,10,41,94,25,41,12,37,5,57,3,75,74,46,6,69,48,21,29,10,6],["Cyprus",1728,0,57,7,88,64,26,14,32,94,29,33,20,15,8,2,3,74,57,39,5,75,33,34,50,32,16],["Croatia",4776,0,50,5,92,68,17,6,29,91,19,26,12,21,6,1,2,74,71,38,6,76,41,32,54,14,10],["Italy",56354,0,52,8,90,76,14,6,22,93,21,31,18,18,6,3,3,74,56,42,6,68,40,28,49,13,14],["Bulgaria",7172,0,58,7,91,45,14,6,54,92,21,25,13,27,6,3,3,73,71,43,8,71,44,25,42,5,11],["Greece",10880,0,64,9,93,68,24,6,30,92,15,23,12,24,4,1,3,73,55,38,6,72,38,31,58,13,9],["Hungary",10119,0,62,8,91,56,12,4,43,90,23,29,17,33,5,13,7,73,68,40,4,74,40,32,40,11,10],["Slovenia",3200,0,48,6,91,69,16,7,28,91,21,28,14,22,8,2,3,73,75,37,5,78,38,30,49,21,11]],"sectors":[["EU",452998,1,49,6,90,68,24,10,29,94,29,38,21,20,10,14,5,76,68,46,7,69,42,26,39,20,10],["Hospitals",1577,0,30,5,88,73,39,17,24,95,39,48,26,22,16,15,8,79,81,47,9,65,31,38,37,17,2],["National government",2918,0,28,4,85,79,45,24,18,93,46,61,32,21,19,22,12,80,77,56,14,45,29,48,23,26,4],["Banks and insurance",830,0,32,5,95,92,67,45,6,98,72,81,65,6,52,17,16,86,60,72,31,34,42,20,14,30,3],["Telecoms and utilities",1044,0,43,6,91,79,47,24,19,94,41,52,32,15,17,20,9,78,57,49,11,60,35,30,35,44,5],["Museums and libraries",6888,0,40,7,81,65,21,9,33,90,22,29,13,21,6,13,5,74,71,42,7,60,31,44,49,21,7],["Cities and municipalities",17158,0,26,6,91,62,29,13,36,90,38,46,25,28,15,19,5,76,76,50,11,56,30,43,35,18,3],["News sites",3525,0,64,15,86,71,33,16,29,94,30,37,22,17,8,10,8,75,58,38,5,69,41,19,33,26,17],["Regions",231,0,34,8,94,87,50,24,10,91,44,58,35,22,20,24,16,82,69,60,18,43,26,46,31,33,2],["High schools",3017,0,24,8,82,54,22,10,47,91,20,33,18,16,5,15,5,75,82,40,5,65,26,52,55,25,26],["Universities",2654,0,44,9,86,83,37,15,16,94,34,49,22,20,11,15,23,78,70,47,9,57,34,36,37,36,16],["Ecommerce",2394,0,61,6,95,84,43,21,15,97,38,58,35,14,14,14,7,79,55,48,9,61,47,13,25,36,14],["Travel and hotels",2713,0,44,7,87,63,20,7,35,93,28,31,19,24,10,14,3,74,62,42,7,70,40,20,38,27,7]],"groups":[["EU",452998,1,49,6,90,68,24,10,29,94,29,38,21,20,10,14,5,76,68,46,7,69,42,26,39,20,10],["Well-known organisations",89890,0,39,7,89,69,30,13,30,92,31,39,22,20,11,16,7,76,69,46,9,62,34,37,41,26,10],["Most visited sites (top 50,000 of the country's Chrome list)",141080,0,61,6,92,74,25,10,24,95,30,46,24,22,10,13,5,77,68,44,6,73,45,17,29,20,13],["Less visited sites (ranked below 50,000)",222028,0,47,6,90,62,18,7,35,94,25,30,16,18,7,14,3,75,69,47,7,72,47,24,48,15,8]]};
+var N={countries:'Country',sectors:'Sector',groups:'Group'},m=document.getElementById('m'),s=document.getElementById('s'),t=document.getElementById('t'),o=document.getElementById('opis');
+function el(n,c,x){var e=document.createElement(n);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function draw(){
+var i=3+K.indexOf(m.value),u=m.value==='median_score'?'':'%',q=M[m.value];
+var r=D[s.value].slice().sort(function(a,b){return b[i]-a[i]||a[0].localeCompare(b[0])});
+t.textContent='';
+r.forEach(function(x){var tr=el('tr',x[2]?'eu':''),th=el('th','',x[0]),b=el('td','b'),f=el('span');th.scope='row';f.style.width=x[i]+'%';b.appendChild(f);tr.appendChild(th);tr.appendChild(el('td','n',x[1].toLocaleString('en-US')));tr.appendChild(b);tr.appendChild(el('td','v',x[i]+u));t.appendChild(tr)});
+o.textContent='';o.appendChild(el('strong','',q[0]));o.appendChild(document.createTextNode(q[1]+' '));
+if(q[2])o.appendChild(el('span','',q[2]>0?'Higher is better.':'Lower is better.'));
+document.getElementById('h').textContent=N[s.value];
+document.getElementById('k').textContent=u?'Share of sites, 0 to 100%':'Median score, 0 to 100';
+document.querySelector('caption').textContent=q[0]+' by '+N[s.value].toLowerCase();
+}
+function save(){try{history.replaceState(null,'','#'+m.value+'/'+s.value)}catch(e){}draw()}
+function load(){var h=location.hash.slice(1).split('/');if(M[h[0]])m.value=h[0];if(D[h[1]])s.value=h[1];draw()}
+m.addEventListener('change',save);s.addEventListener('change',save);window.addEventListener('hashchange',load);load();
+})();
+</script>
+</body>
+</html>
