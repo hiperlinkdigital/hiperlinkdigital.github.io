@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security headers in 27 EU countries | Hiperlink Digital</title>
+<meta name="description" content="How many home pages in each EU country send HSTS, framing protection and a Content-Security-Policy. Measured on 452,998 websites.">
+<style>
+body{font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:46rem;margin:0 auto;padding:2rem 1rem;color:#1d2327;background:#fff}
+h1{font-size:1.8rem;line-height:1.25;margin:0 0 .5rem}
+h2{font-size:1.3rem;margin:2rem 0 .4rem}
+a{color:#0a4b78}
+ul{padding-left:1.2rem}
+footer{margin-top:3rem;font-size:.9rem;color:#50575e}
+@media (prefers-color-scheme:dark){body{color:#e6e6e6;background:#16181a}a{color:#7cc4ff}footer{color:#a7aaad}}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:.35rem .5rem;border-bottom:1px solid #8886}
+</style>
+</head>
+<body>
+<main>
+<h1>Security headers in 27 EU countries</h1>
+<p><em>Written by AI from Hiperlink Digital's own measurements. The figures come from the published report.</em></p>
+<p>We tested 452,998 home pages in all 27 EU countries between 23 December 2026 and 2 January 2027. 94% of them load everything over HTTPS. But 52% send none of the three headers that build on it: HSTS for at least a year, protection against framing, and an enforced Content-Security-Policy (CSP).</p>
+<h2>By country</h2>
+<table>
+<thead><tr><th>Country</th><th>HSTS for a year or more</th><th>Framing protection</th><th>Enforced CSP</th></tr></thead>
+<tbody>
+<tr><td>EU</td><td>29%</td><td>38%</td><td>21%</td></tr>
+<tr><td>Netherlands</td><td>47%</td><td>52%</td><td>27%</td></tr>
+<tr><td>Luxembourg</td><td>40%</td><td>36%</td><td>18%</td></tr>
+<tr><td>Malta</td><td>38%</td><td>43%</td><td>33%</td></tr>
+<tr><td>Finland</td><td>37%</td><td>40%</td><td>25%</td></tr>
+<tr><td>Germany</td><td>37%</td><td>47%</td><td>24%</td></tr>
+<tr><td>Ireland</td><td>34%</td><td>40%</td><td>22%</td></tr>
+<tr><td>Denmark</td><td>32%</td><td>36%</td><td>20%</td></tr>
+<tr><td>Portugal</td><td>32%</td><td>36%</td><td>23%</td></tr>
+<tr><td>Belgium</td><td>31%</td><td>43%</td><td>19%</td></tr>
+<tr><td>France</td><td>31%</td><td>41%</td><td>24%</td></tr>
+<tr><td>Estonia</td><td>30%</td><td>44%</td><td>18%</td></tr>
+<tr><td>Sweden</td><td>30%</td><td>35%</td><td>21%</td></tr>
+<tr><td>Austria</td><td>29%</td><td>36%</td><td>22%</td></tr>
+<tr><td>Cyprus</td><td>29%</td><td>33%</td><td>20%</td></tr>
+<tr><td>Romania</td><td>27%</td><td>36%</td><td>22%</td></tr>
+<tr><td>Slovakia</td><td>25%</td><td>41%</td><td>12%</td></tr>
+<tr><td>Spain</td><td>25%</td><td>34%</td><td>21%</td></tr>
+<tr><td>Czechia</td><td>24%</td><td>49%</td><td>18%</td></tr>
+<tr><td>Lithuania</td><td>24%</td><td>35%</td><td>35%</td></tr>
+<tr><td>Hungary</td><td>23%</td><td>29%</td><td>17%</td></tr>
+<tr><td>Latvia</td><td>23%</td><td>36%</td><td>18%</td></tr>
+<tr><td>Bulgaria</td><td>21%</td><td>25%</td><td>13%</td></tr>
+<tr><td>Italy</td><td>21%</td><td>31%</td><td>18%</td></tr>
+<tr><td>Slovenia</td><td>21%</td><td>28%</td><td>14%</td></tr>
+<tr><td>Poland</td><td>20%</td><td>31%</td><td>13%</td></tr>
+<tr><td>Croatia</td><td>19%</td><td>26%</td><td>12%</td></tr>
+<tr><td>Greece</td><td>15%</td><td>23%</td><td>12%</td></tr>
+</tbody>
+</table>
+<h2>What each header does</h2>
+<ul>
+<li><strong>HSTS</strong> tells the browser to use only HTTPS for your domain, so the first plain HTTP request cannot be intercepted on a later visit.</li>
+<li><strong>Framing protection</strong> (X-Frame-Options, or frame-ancestors in a CSP) stops other sites from showing yours inside a frame and tricking people into clicking.</li>
+<li><strong>CSP</strong> limits where scripts, styles and other files may load from. Only 8% of sites have one with a rule for scripts, which is the part that helps most against injected code.</li>
+</ul>
+<h2>A safe order to add them</h2>
+<ol>
+<li>Start with X-Frame-Options: SAMEORIGIN. It rarely breaks anything, unless another site is supposed to embed yours.</li>
+<li>Send HSTS with a short max-age, such as one day. If nothing breaks, raise it to a year (31536000). Add includeSubDomains only when every subdomain works over HTTPS.</li>
+<li>Run the CSP in Report-Only mode first, read the reports, and enforce it once they are clean.</li>
+</ol>
+<h2>By sector</h2>
+<p>Banks and insurers lead by a wide margin: 72% send HSTS for a year and 81% protect against framing. At the other end, 20% of high schools and 22% of museums and libraries send HSTS.</p>
+<p>All countries and sectors: <a href="https://hiperlink.digital/insights/state-of-the-european-web-2026/">State of the European Web 2026</a></p>
+</main>
+<footer>
+<p><a href="/">Hiperlink Digital on GitHub Pages</a></p>
+</footer>
+</body>
+</html>
